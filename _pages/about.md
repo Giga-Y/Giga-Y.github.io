@@ -14,7 +14,7 @@ I am currently a fourth-year undergraduate student majoring in Communication Eng
 
 I will soon pursue my Ph.D. degree in Information and Communication Engineering at the School of Information Science and Electronic Engineering, Shanghai Jiao Tong University (SJTU), Shanghai, China, under the supervision of Prof. Lilin Yi. I will be affiliated with the **Future Ready Optical Network Technology Research Group (FRONT)** at the **State Key Laboratory of Photonics and Communications, SJTU**.
 
-My future research interests include **AI Agents for optical networks**, with a particular focus on intelligent and autonomous optical network management and operation.
+My future research interests include **AI Agents for Optical Networks and Data Center Interconnect (DCI)**, with a particular focus on intelligent and autonomous optical network management and operation.
 
 If you are interested in my research or would like to explore potential collaborations, please feel free to reach out!
 
