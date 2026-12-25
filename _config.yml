@@ -7,7 +7,7 @@
 
 # Site Settings
 title                    : "Yang Gu （顾杨）"
-description              : "Incoming Ph.D. student at Shanghai Jiao Tong University (SJTU), focusing on AI Agents for Optical Networks."
+description              : "Incoming Ph.D. student at Shanghai Jiao Tong University (SJTU), focusing on AI Agents for Optical Networks and Data Center interconnect (DCI)."
 repository               : "Giga-Y/Giga-Y.github.io"
 google_scholar_stats_use_cdn : true
 
@@ -23,7 +23,7 @@ baidu_site_verification  :  # get baidu_site_verification from https://ziyuan.ba
 author:
   name             : "Yang Gu （顾杨）"
   avatar           : "images/179112163400332.webp"
-  bio              : "Incoming Ph.D. @ SJTU | AI Agents for Optical Networks"
+  bio              : "Incoming Ph.D. @ SJTU | AI Agents for Optical Networks and Data Center Interconnect (DCI)"
   location         : "Shanghai, China"
   employer         :
   pubmed           : 
